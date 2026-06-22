@@ -5,10 +5,9 @@ package kafkamgmt.v1;
 import "google/api/annotations.proto";
 import "google/protobuf/timestamp.proto";
 
-// go_package is a neutral placeholder. Each consumer (kafaka_management_service,
-// kmsvc-sdk, ...) generates into its own module path and MUST override this via
-// buf.gen.yaml managed-mode `override`, not by forking this file.
-option go_package = "github.com/rockliang/kmsvc-proto/gen/kafkamgmt/v1;kafkamgmtv1";
+// Generated Go code is committed to this repo under gen/kafkamgmt/v1 and
+// consumed directly via `go get`. Consumers do not run buf generate themselves.
+option go_package = "forgejo.riotpiao.homelab.com/rock/kmsvc-proto/gen/kafkamgmt/v1;kafkamgmtv1";
 
 // QueueService is the message-plane API for the Kafka Management Service.
 // Queue lifecycle (create/delete/configure) is managed via the Queue CRD,
