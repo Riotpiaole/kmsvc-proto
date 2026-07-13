@@ -1,4 +1,4 @@
-module forgejo.riotpiao.homelab.com/riotpiao.com/kmsvc-proto
+module github.com/Riotpiaole/kmsvc-proto
 
 go 1.25.0
 
